@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Script Master AI",
+  "description": "Sellable white-label AI YouTube script studio for Shorts, long-form videos, stories, hooks, SEO titles, descriptions, hashtags, and scene-by-scene breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
